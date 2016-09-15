@@ -54,7 +54,7 @@ To delete an app, add the value **archive** to the `tags` field (more [info](htt
 }
 ```
 
-- `category-ids`: List of approved `category id` (see this list https://github.com/dkhamsing/open-source-react-native-apps/wiki/Categories)
+- `category-ids`: List of approved `category id` (see this list https://github.com/vitorebatista/open-source-react-native-apps/wiki/Categories)
 
 - `itunes`: Link to App Store
 
